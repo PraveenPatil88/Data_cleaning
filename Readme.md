@@ -214,6 +214,6 @@ The final dataset can now be used for further **data analysis, visualization, an
 
 **Praveen Patil**
 
-Data Analytics Intern – Oasis Infobyte
+Data Analytics 
 
 ````
